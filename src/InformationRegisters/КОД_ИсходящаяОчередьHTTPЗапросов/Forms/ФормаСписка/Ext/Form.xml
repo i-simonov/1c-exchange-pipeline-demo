@@ -1,0 +1,51 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events><Event name="OnCreateAtServer">ПриСозданииНаСервере</Event></Events>
+	<ChildItems>
+		<Table name="Список" id="1">
+			<Representation>List</Representation>
+			<RowSelectionMode>Row</RowSelectionMode>
+			<DataPath>Список</DataPath>
+			<ContextMenu name="СписокКонтекстноеМеню" id="2"/>
+			<AutoCommandBar name="СписокКоманднаяПанель" id="3">
+				<ChildItems>
+					<Button name="ОбработатьВсе" id="4"><Type>CommandBarButton</Type><CommandName>Form.Command.ОбработатьВсе</CommandName></Button>
+					<Button name="ОбработатьВыделенныеСообщения" id="5"><Type>CommandBarButton</Type><CommandName>Form.Command.ОбработатьВыделенныеСообщения</CommandName></Button>
+				</ChildItems>
+			</AutoCommandBar>
+			<ChildItems>
+				<LabelField name="ТипСообщения" id="30"><DataPath>Список.ТипСообщения</DataPath></LabelField>
+				<LabelField name="Идентификатор" id="10"><DataPath>Список.Идентификатор</DataPath></LabelField>
+				<LabelField name="ДатаСоздания" id="11"><DataPath>Список.ДатаСоздания</DataPath></LabelField>
+				<LabelField name="Состояние" id="12"><DataPath>Список.Состояние</DataPath></LabelField>
+				<LabelField name="ОбъектИсточник" id="13"><DataPath>Список.ОбъектИсточник</DataPath></LabelField>
+				<LabelField name="УзелОбмена" id="14"><DataPath>Список.УзелОбмена</DataPath></LabelField>
+				<LabelField name="МетодHTTP" id="15"><DataPath>Список.МетодHTTP</DataPath></LabelField>
+				<LabelField name="АдресЗапроса" id="16"><DataPath>Список.АдресЗапроса</DataPath></LabelField>
+				<LabelField name="КоличествоПопыток" id="17"><DataPath>Список.КоличествоПопыток</DataPath></LabelField>
+				<LabelField name="СледующаяПопытка" id="18"><DataPath>Список.СледующаяПопытка</DataPath></LabelField>
+				<LabelField name="КодСостоянияHTTP" id="19"><DataPath>Список.КодСостоянияHTTP</DataPath></LabelField>
+				<LabelField name="ТекстОшибки" id="20"><DataPath>Список.ТекстОшибки</DataPath></LabelField>
+				<LabelField name="ТелоЗапроса" id="21"><DataPath>Список.ТелоЗапроса</DataPath></LabelField>
+				<LabelField name="ТелоОтвета" id="22"><DataPath>Список.ТелоОтвета</DataPath></LabelField>
+			</ChildItems>
+		</Table>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Список" id="1">
+			<Type><v8:Type>cfg:DynamicList</v8:Type></Type>
+			<MainAttribute>true</MainAttribute>
+			<UseAlways><Field>Список.Идентификатор</Field></UseAlways>
+			<Settings xsi:type="DynamicList">
+				<ManualQuery>false</ManualQuery>
+				<DynamicDataRead>true</DynamicDataRead>
+				<MainTable>InformationRegister.КОД_ИсходящаяОчередьHTTPЗапросов</MainTable>
+			</Settings>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="ОбработатьВсе" id="1"><Title><v8:item><v8:lang>ru</v8:lang><v8:content>Обработать все</v8:content></v8:item></Title><Action>ОбработатьВсе</Action></Command>
+		<Command name="ОбработатьВыделенныеСообщения" id="2"><Title><v8:item><v8:lang>ru</v8:lang><v8:content>Обработать выделенные сообщения</v8:content></v8:item></Title><Action>ОбработатьВыделенныеСообщения</Action></Command>
+	</Commands>
+</Form>

@@ -30,6 +30,10 @@
 				<xr:Item xsi:type="xr:MDObjectRef">DataProcessor.Демо_КОД_Обработчик_МаршрутизаторЗаказов</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">DataProcessor.Демо_КОД_Обработчик_МаршрутизаторТоваров</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">DataProcessor.Демо_КОД_Обработчик_СвязаннаяРегистрацияТоваров</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">DataProcessor.КОД_КонвейерОбработчиковHTTPБазовый</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">DataProcessor.КОД_Обработчик_РазборОчередиHTTPЗапросов</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">DataProcessor.КОД_Обработчик_УдалениеHTTPЗапросаИзОчереди</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">DataProcessor.КОД_Обработчик_ОтправкаHTTPЗапроса</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">DataProcessor.КОД_Обработчик_ОтправительСообщенияВОчередь</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">DataProcessor.Демо_КОД_РеестрСценариевРегистрация_ОбменПортал</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">DataProcessor.КОД_Обработчик_ИсключениеОтправителя</xr:Item>
@@ -44,6 +48,7 @@
 				<xr:Item xsi:type="xr:MDObjectRef">ScheduledJob.КОД_ПовторнаяЗагрузкаСообщений</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">ScheduledJob.КОД_ОтложенныйПроцессинг</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">ScheduledJob.КОД_ЗагрузкаСообщений</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">ScheduledJob.Демо_КОД_ОтправкаHTTPЗапросов</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">EventSubscription.КОД_ОтложенноеПроведениеОбработкаПроведения</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">EventSubscription.КОД_ОтложенноеПроведениеПередУдалением</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">EventSubscription.КОД_ОтложенноеПроведениеПриЗаписи</xr:Item>

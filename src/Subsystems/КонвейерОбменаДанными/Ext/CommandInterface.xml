@@ -26,6 +26,11 @@
 				<xr:Common>false</xr:Common>
 			</Visibility>
 		</Command>
+		<Command name="InformationRegister.КОД_ИсходящаяОчередьHTTPЗапросов.StandardCommand.OpenList">
+			<Visibility>
+				<xr:Common>false</xr:Common>
+			</Visibility>
+		</Command>
 		<Command name="Catalog.Демо_КОД_КатегорииТоваров.StandardCommand.OpenList">
 			<Visibility>
 				<xr:Common>false</xr:Common>

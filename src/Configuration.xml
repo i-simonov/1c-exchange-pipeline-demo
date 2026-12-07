@@ -121,6 +121,7 @@
 			<CommonModule>КОД_ОтложенныйПроцессинг</CommonModule>
 			<CommonModule>КОД_ПовторнаяЗагрузкаСообщений</CommonModule>
 			<CommonModule>КОД_ДиспетчерЗагрузкиСообщений</CommonModule>
+			<CommonModule>Демо_КОД_ОтправкаHTTPЗапросов</CommonModule>
 			<CommonModule>КОД_ДиспетчерЗагрузкиСообщенийПереопределяемый</CommonModule>
 			<ExchangePlan>Демо_КОД_ОбменСайтом</ExchangePlan>
 			<ExchangePlan>Демо_КОД_ОбменПортал</ExchangePlan>
@@ -133,6 +134,7 @@
 			<EventSubscription>КОД_ОтложеннаяОбработкаПередУдалениемСправочники</EventSubscription>
 			<EventSubscription>КОД_ОтложеннаяОбработкаУдаленияПроведения</EventSubscription>
 			<ScheduledJob>КОД_ЗагрузкаСообщений</ScheduledJob>
+			<ScheduledJob>Демо_КОД_ОтправкаHTTPЗапросов</ScheduledJob>
 			<ScheduledJob>КОД_ОтложенныйПроцессинг</ScheduledJob>
 			<ScheduledJob>КОД_ПовторнаяЗагрузкаСообщений</ScheduledJob>
 			<DefinedType>КОД_ОбъектыОтложеннойОбработки</DefinedType>
@@ -144,6 +146,7 @@
 			<Document>Демо_Заказ</Document>
 			<Enum>КОД_ВидыОбработкиДокументов</Enum>
 			<Enum>КОД_СостоянияОтложеннойОбработки</Enum>
+			<Enum>КОД_СостоянияHTTPЗапросов</Enum>
 			<DataProcessor>КОД_РучнаяРегистрация</DataProcessor>
 			<DataProcessor>КОД_КонвейерОбработчиковРегистрацияБазовый</DataProcessor>
 			<DataProcessor>КОД_РеестрСценариевРегистрация_ИмяПланаОбмена</DataProcessor>
@@ -156,6 +159,10 @@
 			<DataProcessor>Демо_КОД_Обработчик_МаршрутизаторЗаказов</DataProcessor>
 			<DataProcessor>Демо_КОД_Обработчик_МаршрутизаторТоваров</DataProcessor>
 			<DataProcessor>Демо_КОД_Обработчик_СвязаннаяРегистрацияТоваров</DataProcessor>
+			<DataProcessor>КОД_КонвейерОбработчиковHTTPБазовый</DataProcessor>
+			<DataProcessor>КОД_Обработчик_РазборОчередиHTTPЗапросов</DataProcessor>
+			<DataProcessor>КОД_Обработчик_УдалениеHTTPЗапросаИзОчереди</DataProcessor>
+			<DataProcessor>КОД_Обработчик_ОтправкаHTTPЗапроса</DataProcessor>
 			<DataProcessor>КОД_Обработчик_ОтправительСообщенияВОчередь</DataProcessor>
 			<DataProcessor>Демо_КОД_Обработчик_ВалидацияПоJSONSchema</DataProcessor>
 			<DataProcessor>КОД_КонвейерОбработчиковЗагрузкаБазовый</DataProcessor>
@@ -165,10 +172,16 @@
 			<DataProcessor>КОД_Обработчик_ИсключениеОтправителя</DataProcessor>
 			<DataProcessor>Демо_КОД_РеестрСценариевРегистрация_ОбменПортал</DataProcessor>
 			<InformationRegister>КОД_ИсходящаяОчередьСообщений</InformationRegister>
+			<InformationRegister>КОД_ИсходящаяОчередьHTTPЗапросов</InformationRegister>
 			<InformationRegister>КОД_ВходящаяОчередьСообщений</InformationRegister>
 			<InformationRegister>КОД_ОшибкиЗагрузкиСообщений</InformationRegister>
 			<InformationRegister>КОД_ОтложенныйПроцессинг</InformationRegister>
 			<AccumulationRegister>Демо_Заказы</AccumulationRegister>
+			<CommonModule>КОД_ОтправкаHTTPЗапросовПереопределяемый</CommonModule>
+			<CommonModule>КОД_ОтправкаHTTPЗапросов</CommonModule>
+			<DataProcessor>КОД_РеестрСценариевHTTP_ИмяПланаОбмена</DataProcessor>
+			<HTTPService>КОД_МониторингHTTPОчереди</HTTPService>
+			<DataProcessor>Демо_КОД_РеестрСценариевHTTP_ОбменСайтом</DataProcessor>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>
